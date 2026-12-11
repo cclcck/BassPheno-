@@ -1,0 +1,14 @@
+{
+  "project_root": "data",
+  "output_dir": "runs",
+  "device": "auto",
+  "deepseek_base_url": "https://api.deepseek.com",
+  "deepseek_model": "deepseek-flash",
+  "deepseek_api_key_env": "DEEPSEEK_API_KEY",
+  "torch_threads": 4,
+  "ig_steps": 64,
+  "deepseek_timeout_seconds": 120,
+  "deepseek_max_tokens": 1800,
+  "max_tool_rounds": 4,
+  "server_port": 7860
+}

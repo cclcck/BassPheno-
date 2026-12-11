@@ -1,0 +1,14 @@
+torch==2.9.1
+torchvision==0.24.1
+numpy>=1.26,<3
+Pillow>=10,<13
+matplotlib>=3.8,<4
+requests>=2.31,<3
+gradio==6.31.0
+openpyxl>=3.1.5,<4
+defusedxml>=0.7.1,<1
+
+pdfplumber>=0.11,<0.12
+xlrd>=2,<3
+rapidocr-onnxruntime>=1.4,<2
+opencv-python>=4.8,<5
